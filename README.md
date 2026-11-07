@@ -259,10 +259,11 @@ npm run dev -- --port 8000
 ### 📚 基础入门教程
 
 | 序号 | 教程名称                            | 视频链接 |
-|:---:|:--------------------------------|:---|
-| 1 | 【NexIoT课程】（一）IDEA与Docker一键启动    | [📺 B站观看](https://www.bilibili.com/video/BV1WNUnBnEx5/) |
-| 2 | 【NexIoT课程】（二）EMQX配置             | [📺 B站观看](https://www.bilibili.com/video/BV1MdUJB4E7k/) |
-| 2 | 【NexIoT课程】（三）工业采集 Modbus 从零保姆教程 | [📺 B站观看](https://www.bilibili.com/video/BV13eNc6qEPw/?spm_id_from=333.1387.0.0) |
+|:--:|:--------------------------------|:---|
+| 1  | 【NexIoT课程】（一）IDEA与Docker一键启动    | [📺 B站观看](https://www.bilibili.com/video/BV1WNUnBnEx5/) |
+| 2  | 【NexIoT课程】（二）EMQX配置             | [📺 B站观看](https://www.bilibili.com/video/BV1MdUJB4E7k/) |
+| 3  | 【NexIoT课程】（三）工业采集 Modbus 从零保姆教程 | [📺 B站观看](https://www.bilibili.com/video/BV13eNc6qEPw/?spm_id_from=333.1387.0.0) |
+| 4  | 【NexIoT课程】（四）整体介绍：这才是真正好用的物联网平台 | [📺 B站观看](https://www.bilibili.com/video/BV1fZwtzPEsn/?share_source=copy_web&vd_source=c9e1500efcc8aa0763f711fadaa68dff) |
 
 
 ### 📨 MQTT接入教程
