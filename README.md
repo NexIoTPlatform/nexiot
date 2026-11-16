@@ -241,13 +241,11 @@ npm run dev -- --port 8000
    <tr>
     <td align="center" width="50%">
       <strong>轨道交通</strong><br/><br/>
-      <img src="__MACOSX/shot/kehu/szdt.png" alt="深圳地铁" height="28" /><br/>
-      深圳地铁
+      一线城市铁路
     </td>
     <td align="center" width="50%">
       <strong>交通基建</strong><br/><br/>
-      <img src="__MACOSX/shot/kehu/ynjt.png" alt="云南交投" height="28" /><br/>
-      云南交投
+      省级交投、市城投等
     </td>
   </tr>
 </table>
