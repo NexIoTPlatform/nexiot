@@ -171,6 +171,21 @@ npm run dev -- --port 8000
 | ![首页](__MACOSX/shot/20261107/21-video.png)  | ![点位模版](__MACOSX/shot/20261107/24-videox.png)    |
 | ![产品](__MACOSX/shot/20261107/21-unview.png)  | ![magic调试](__MACOSX/shot/20261107/23-videos.png) |
 
+
+#### 📡 视频AIoT+模型+算法+推理
+
+一句话：视频到边缘，文件到 OSS，告警到平台
+
+|                                            |                                              |
+|--------------------------------------------|----------------------------------------------|
+| ![首页](__MACOSX/shot/20261107/70-00.png)    | ![点位模版](__MACOSX/shot/20261107/70-01.png)    |
+| ![产品](__MACOSX/shot/20261107/70-model.png) | ![magic调试](__MACOSX/shot/20261107/70-sb.png) |
+| ![产品](__MACOSX/shot/20261107/70-xl.png)    | ![magic调试](__MACOSX/shot/20261107/70-tl.png) |
+| ![产品](__MACOSX/shot/20261107/70-sf.png)    | ![magic调试](__MACOSX/shot/20261107/70-by.png) |
+
+
+
+
 #### 📡 Mac/Win 双客户端
 
 支持Mac/Win,支持硬解、低延迟
@@ -183,7 +198,7 @@ npm run dev -- --port 8000
 
 |                                               |                                                |
 |-----------------------------------------------|------------------------------------------------|
-| ![首页](__MACOSX/shot/20261107/40-alarmindex.png)  | ![点位模版](__MACOSX/shot/20261107/41-image.png)   |
+| ![首页](__MACOSX/shot/20261107/40-alarmindex.png)  | ![点位模版](__MACOSX/shot/20261107/41-ims.png)     |
 | ![产品](__MACOSX/shot/20261107/42-center.png)  | ![magic调试](__MACOSX/shot/20261107/43-flow.png) |
 
 #### 📡 组态大屏
